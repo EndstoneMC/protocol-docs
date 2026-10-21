@@ -49,7 +49,9 @@
     {
       "name": "Extra Shape Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           null,
           "ArrowDataPayload",

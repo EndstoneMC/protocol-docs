@@ -1,6 +1,7 @@
 {
   "id": 43,
   "name": "SetSpawnPositionPacket",
+  "notes": "see RespawnPacket",
   "fields": [
     {
       "name": "Spawn Position Type",
@@ -9,7 +10,7 @@
     },
     {
       "name": "Block Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Dimension type",
@@ -17,7 +18,7 @@
     },
     {
       "name": "Spawn Block Pos",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     }
   ]
 }

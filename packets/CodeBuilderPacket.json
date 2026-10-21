@@ -1,6 +1,7 @@
 {
   "id": 150,
   "name": "CodeBuilderPacket",
+  "notes": "This is EDU exclusively.It is sent once from _sendLevelData() in the start of a game from the server,\n\tand once per CodeBuilderCommand",
   "fields": [
     {
       "name": "URL",

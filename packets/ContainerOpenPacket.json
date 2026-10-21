@@ -12,7 +12,7 @@
     },
     {
       "name": "Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Target Actor ID",

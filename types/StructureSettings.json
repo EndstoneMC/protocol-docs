@@ -19,11 +19,11 @@
     },
     {
       "name": "Structure Size",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Structure Offset",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Last Edit Player",

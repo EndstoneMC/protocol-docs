@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Pos",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Runtime Id",

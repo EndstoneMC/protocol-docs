@@ -7,8 +7,12 @@
       "type": "bool"
     },
     {
-      "name": "Binary Payload",
-      "type": "CompoundTag"
+      "name": "Raw Variant Name",
+      "type": "string"
+    },
+    {
+      "name": "Raw Variant Data",
+      "type": "string"
     }
   ]
 }

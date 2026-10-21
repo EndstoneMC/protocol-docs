@@ -1,6 +1,7 @@
 {
   "id": 9,
   "name": "TextPacket",
+  "notes": "Used for commands, messages, and other info printed to the screen. Most of which are server->client or server broadcasted to all clients, but some cases have a client to other client via the server",
   "fields": [
     {
       "name": "Localize?",
@@ -9,7 +10,11 @@
     {
       "name": "Body",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "name": "Message Type",
+          "type": "uint8",
+          "enum": "TextPacketType"
+        },
         "cases": [
           "TextPacketPayload::MessageOnly",
           "TextPacketPayload::AuthorAndMessage",

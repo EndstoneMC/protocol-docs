@@ -2163,7 +2163,7 @@
     },
     {
       "name": "Undefined",
-      "value": 597
+      "value": 599
     },
     {
       "name": "StoneSpearAttackHit",
@@ -2236,6 +2236,14 @@
     {
       "name": "NetheriteSpearUse",
       "value": 596
+    },
+    {
+      "name": "PauseGrowth",
+      "value": 597
+    },
+    {
+      "name": "ResetGrowth",
+      "value": 598
     }
   ]
 }

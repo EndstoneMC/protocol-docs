@@ -9,7 +9,9 @@
     {
       "name": "Operation",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "BookEditAction::ReplacePage",
           "BookEditAction::AddPage",

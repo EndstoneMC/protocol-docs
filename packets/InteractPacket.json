@@ -1,6 +1,7 @@
 {
   "id": 33,
   "name": "InteractPacket",
+  "notes": "Used for inventory button press and in _updateInteraction() for a variety of purposes. From the client.",
   "fields": [
     {
       "name": "Action",

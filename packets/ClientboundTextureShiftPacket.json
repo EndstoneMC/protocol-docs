@@ -22,7 +22,9 @@
     {
       "name": "All Steps",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Current Length In Ticks",

@@ -1,11 +1,14 @@
 {
   "id": 337,
   "name": "VoxelShapesPacket",
+  "notes": "Sends the serializable voxel shapes data to the client as it's needed on both the client and server.",
   "fields": [
     {
       "name": "Shapes",
       "type": "VoxelShapes::SerializableVoxelShape",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Name Map",
@@ -13,6 +16,10 @@
         "key": "string",
         "value": "VoxelShapes::RegistryHandle"
       }
+    },
+    {
+      "name": "Custom Shape Count",
+      "type": "uint16"
     }
   ]
 }

@@ -74,6 +74,18 @@
       "value": 17
     },
     {
+      "name": "RecipeFoodContainer",
+      "value": 64
+    },
+    {
+      "name": "RecipeBlocksContainer",
+      "value": 65
+    },
+    {
+      "name": "RecipeFurnaceItemsContainer",
+      "value": 66
+    },
+    {
       "name": "RecipeSearchContainer",
       "value": 18
     },

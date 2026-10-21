@@ -41,7 +41,9 @@
     {
       "name": "Memory Category Values",
       "type": "Memory::MemoryCategoryCounter",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

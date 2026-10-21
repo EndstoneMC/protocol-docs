@@ -1,6 +1,7 @@
 {
   "id": 36,
   "name": "PlayerActionPacket",
+  "notes": "The expected actions change depending on the ServerAuthMovementMode specified in the StartGamePacket.\n\tSee the PlayerActionType enum for details on which have differing behavior.\n\tSee also PlayerAuthInputPacket and InventoryTransactionPacket for similar types of player actions.",
   "fields": [
     {
       "name": "Player Runtime ID",
@@ -13,11 +14,11 @@
     },
     {
       "name": "Block Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Result Pos",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Face",

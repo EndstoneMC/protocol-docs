@@ -1,6 +1,7 @@
 {
   "id": 141,
   "name": "AnvilDamagePacket",
+  "notes": "Sends the current damage the anvil has taken per use from client.",
   "fields": [
     {
       "name": "Damage Amount",
@@ -8,7 +9,7 @@
     },
     {
       "name": "Block Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     }
   ]
 }

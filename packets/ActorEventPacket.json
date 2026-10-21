@@ -1,6 +1,7 @@
 {
   "id": 27,
   "name": "ActorEventPacket",
+  "notes": "Ranges from a crossbow being ready to fire to taming animals..., some of which may be obsolete (frex, ADD_PLAYER_LEVELS)",
   "fields": [
     {
       "name": "Target Runtime ID",

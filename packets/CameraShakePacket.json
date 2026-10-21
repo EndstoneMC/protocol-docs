@@ -1,6 +1,7 @@
 {
   "id": 159,
   "name": "CameraShakePacket",
+  "notes": "It may be used to queue or stop a camera shake",
   "fields": [
     {
       "name": "Intensity",

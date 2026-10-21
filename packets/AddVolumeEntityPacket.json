@@ -26,11 +26,11 @@
     },
     {
       "name": "Min Bounds",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Max Bounds",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Dimension Type",

@@ -1,6 +1,7 @@
 {
   "id": 44,
   "name": "AnimatePacket",
+  "notes": "Combination of server bound and client bound packets to trigger animations.",
   "fields": [
     {
       "name": "Action",

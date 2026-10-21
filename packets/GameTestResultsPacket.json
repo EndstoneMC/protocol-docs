@@ -1,6 +1,7 @@
 {
   "id": 195,
   "name": "GameTestResultsPacket",
+  "notes": "Internal Text Packet",
   "fields": [
     {
       "name": "Succeeded",

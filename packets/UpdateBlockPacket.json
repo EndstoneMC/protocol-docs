@@ -1,10 +1,11 @@
 {
   "id": 21,
   "name": "UpdateBlockPacket",
+  "notes": "This happens often. Luckily, the packets are small.",
   "fields": [
     {
       "name": "Block Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Block Runtime ID",

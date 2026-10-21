@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Block Position",
-      "type": "NetworkBlockPosition"
+      "type": "BlockPos"
     },
     {
       "name": "Event Type",

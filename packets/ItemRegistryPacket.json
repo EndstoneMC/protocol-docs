@@ -1,11 +1,14 @@
 {
   "id": 162,
   "name": "ItemRegistryPacket",
+  "notes": "This packet needs to be sent immediately after the StartGamePacket for primary clients.",
   "fields": [
     {
       "name": "Item Data",
       "type": "ItemData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "description": "Verify that specified items exist"
       }

@@ -11,7 +11,9 @@
     {
       "name": "Enum Options",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }
