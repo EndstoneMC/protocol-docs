@@ -37,6 +37,13 @@
     {
       "name": "AvgUnaccountedTimePercent",
       "type": "float"
+    },
+    {
+      "name": "Memory Category Values",
+      "type": "Memory::MemoryCategoryCounter",
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

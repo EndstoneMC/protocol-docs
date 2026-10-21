@@ -29,7 +29,9 @@
     {
       "name": "mRuntimeIds",
       "type": "ActorRuntimeID",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

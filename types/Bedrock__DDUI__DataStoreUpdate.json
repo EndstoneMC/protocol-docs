@@ -27,7 +27,9 @@
     {
       "name": "Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "double",
           "bool",
@@ -45,7 +47,14 @@
       }
     },
     {
-      "name": "Update Count",
+      "name": "Property Update Count",
+      "type": "uint32",
+      "constraints": {
+        "maximum": 4294967294
+      }
+    },
+    {
+      "name": "Path Update Count",
       "type": "uint32",
       "constraints": {
         "maximum": 4294967294

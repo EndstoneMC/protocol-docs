@@ -30,7 +30,7 @@
       "value": 33024
     },
     {
-      "name": "UndeadMob",
+      "name": "UndeadMonster",
       "value": 68352
     },
     {
@@ -151,11 +151,11 @@
     },
     {
       "name": "SkeletonHorse",
-      "value": 2186010
+      "value": 2183962
     },
     {
       "name": "ZombieHorse",
-      "value": 2186011
+      "value": 2183963
     },
     {
       "name": "Zombie",
@@ -619,7 +619,7 @@
     },
     {
       "name": "ZombieNautilus",
-      "value": 76694
+      "value": 74646
     },
     {
       "name": "Parched",
@@ -627,7 +627,7 @@
     },
     {
       "name": "CamelHusk",
-      "value": 68504
+      "value": 70552
     }
   ]
 }

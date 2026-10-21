@@ -18,7 +18,9 @@
     {
       "name": "Event Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "LegacyTelemetryEventPacketPayload::Achievement",
           "LegacyTelemetryEventPacketPayload::Interaction",

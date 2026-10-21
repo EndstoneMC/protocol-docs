@@ -16,7 +16,9 @@
     {
       "name": "PackSettingValue",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "float",
           "bool",

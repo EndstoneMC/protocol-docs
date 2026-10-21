@@ -2,27 +2,16 @@
   "name": "TextPacketPayload::AuthorAndMessage",
   "fields": [
     {
-      "name": "chat",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "chat"
-    },
-    {
-      "name": "whisper",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "whisper"
-    },
-    {
-      "name": "announcement",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "announcement"
-    },
-    {
       "name": "Message Type",
       "type": "uint8",
-      "enum": "TextPacketType"
+      "enum": "TextPacketType",
+      "constraints": {
+        "enum_values": [
+          1,
+          7,
+          8
+        ]
+      }
     },
     {
       "name": "Player Name",

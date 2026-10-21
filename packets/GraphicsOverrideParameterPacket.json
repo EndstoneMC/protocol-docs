@@ -13,6 +13,16 @@
       }
     },
     {
+      "name": "Float Value",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "Vec3 Value",
+      "type": "Vec3",
+      "optional": true
+    },
+    {
       "name": "Biome Identifier",
       "type": "string",
       "constraints": {

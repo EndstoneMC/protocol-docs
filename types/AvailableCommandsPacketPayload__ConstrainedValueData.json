@@ -12,7 +12,9 @@
     {
       "name": "Constraint Indices",
       "type": "uint8",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 250
       }

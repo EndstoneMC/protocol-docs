@@ -6,7 +6,9 @@
       "name": "Hud Element",
       "type": "varint32",
       "enum": "HudElement",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Hud Visible",

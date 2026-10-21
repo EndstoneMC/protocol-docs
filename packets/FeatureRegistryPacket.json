@@ -5,7 +5,9 @@
     {
       "name": "FeaturesDataList",
       "type": "FeatureRegistry::FeatureBinaryJsonFormat",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

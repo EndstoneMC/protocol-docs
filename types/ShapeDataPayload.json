@@ -42,9 +42,16 @@
       "optional": true
     },
     {
+      "name": "Attached To Entity ID",
+      "type": "ActorRuntimeID",
+      "optional": true
+    },
+    {
       "name": "Extra Shape Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           null,
           "ArrowDataPayload",

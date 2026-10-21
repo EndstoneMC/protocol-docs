@@ -12,17 +12,23 @@
     {
       "name": "curve",
       "type": "Vec3",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "progressKeyFrames",
-      "type": "Vec2",
-      "repeat": "uvarint32"
+      "type": "CameraInstructionOptions::SplineInstruction::SplineProgressOption",
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "rotationOption",
       "type": "CameraInstructionOptions::SplineInstruction::SplineRotationOption",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

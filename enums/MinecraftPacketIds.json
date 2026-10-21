@@ -886,6 +886,10 @@
       "value": 319
     },
     {
+      "name": "CameraAimAssistActorPriority",
+      "value": 339
+    },
+    {
       "name": "CameraAimAssistPresets",
       "value": 320
     },

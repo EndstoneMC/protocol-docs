@@ -2,45 +2,19 @@
   "name": "TextPacketPayload::MessageOnly",
   "fields": [
     {
-      "name": "raw",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "raw"
-    },
-    {
-      "name": "tip",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "tip"
-    },
-    {
-      "name": "systemMessage",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "systemMessage"
-    },
-    {
-      "name": "textObjectWhisper",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "textObjectWhisper"
-    },
-    {
-      "name": "textObjectAnnouncement",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "textObjectAnnouncement"
-    },
-    {
-      "name": "textObject",
-      "type": "string",
-      "enum": "TextPacketType",
-      "value": "textObject"
-    },
-    {
       "name": "Message Type",
       "type": "uint8",
-      "enum": "TextPacketType"
+      "enum": "TextPacketType",
+      "constraints": {
+        "enum_values": [
+          0,
+          5,
+          6,
+          9,
+          11,
+          10
+        ]
+      }
     },
     {
       "name": "Message",

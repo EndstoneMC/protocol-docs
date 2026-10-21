@@ -5,12 +5,16 @@
     {
       "name": "Camera Aim-Assist Presets",
       "type": "SharedTypes::v1_21_50::CameraAimAssistCategoryDefinition",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Camera Aim-Assist Categories",
       "type": "SharedTypes::v1_21_120::CameraAimAssistPresetDefinition",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Operation",

@@ -2,12 +2,17 @@
   "name": "CameraInstructionOptions::SplineInstruction::SplineRotationOption",
   "fields": [
     {
-      "name": "Key frame values",
+      "name": "Key frame value",
       "type": "Vec3"
     },
     {
-      "name": "Key frame times",
+      "name": "Key frame time",
       "type": "float"
+    },
+    {
+      "name": "Key frame easing func",
+      "type": "string",
+      "enum": "EasingType"
     }
   ]
 }

@@ -9,7 +9,9 @@
     {
       "name": "Client Pixels List",
       "type": "MapInfoRequestPacketAnon::ClientPixelsProxy",
-      "repeat": "uint32",
+      "repeat": {
+        "prefix": "uint32"
+      },
       "constraints": {
         "max_items": 16384
       }

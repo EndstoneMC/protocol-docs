@@ -7,11 +7,11 @@
     },
     {
       "name": "Contents Type",
-      "type": "int16"
+      "type": "varint32"
     },
     {
       "name": "Fill Level",
-      "type": "int16"
+      "type": "varint32"
     }
   ]
 }

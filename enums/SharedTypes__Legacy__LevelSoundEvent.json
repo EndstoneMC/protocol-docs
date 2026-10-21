@@ -2158,8 +2158,84 @@
       "value": 577
     },
     {
-      "name": "Undefined",
+      "name": "SaddleInWater",
       "value": 578
+    },
+    {
+      "name": "Undefined",
+      "value": 597
+    },
+    {
+      "name": "StoneSpearAttackHit",
+      "value": 579
+    },
+    {
+      "name": "IronSpearAttackHit",
+      "value": 580
+    },
+    {
+      "name": "CopperSpearAttackHit",
+      "value": 581
+    },
+    {
+      "name": "GoldenSpearAttackHit",
+      "value": 582
+    },
+    {
+      "name": "DiamondSpearAttackHit",
+      "value": 583
+    },
+    {
+      "name": "NetheriteSpearAttackHit",
+      "value": 584
+    },
+    {
+      "name": "StoneSpearAttackMiss",
+      "value": 585
+    },
+    {
+      "name": "IronSpearAttackMiss",
+      "value": 586
+    },
+    {
+      "name": "CopperSpearAttackMiss",
+      "value": 587
+    },
+    {
+      "name": "GoldenSpearAttackMiss",
+      "value": 588
+    },
+    {
+      "name": "DiamondSpearAttackMiss",
+      "value": 589
+    },
+    {
+      "name": "NetheriteSpearAttackMiss",
+      "value": 590
+    },
+    {
+      "name": "StoneSpearUse",
+      "value": 591
+    },
+    {
+      "name": "IronSpearUse",
+      "value": 592
+    },
+    {
+      "name": "CopperSpearUse",
+      "value": 593
+    },
+    {
+      "name": "GoldenSpearUse",
+      "value": 594
+    },
+    {
+      "name": "DiamondSpearUse",
+      "value": 595
+    },
+    {
+      "name": "NetheriteSpearUse",
+      "value": 596
     }
   ]
 }
