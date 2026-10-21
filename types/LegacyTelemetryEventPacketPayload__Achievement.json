@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Achievement ID",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "MinecraftEventing::AchievementIds"
     }
   ]

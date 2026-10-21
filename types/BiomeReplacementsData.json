@@ -4,7 +4,9 @@
     {
       "name": "biome replacements",
       "type": "BiomeReplacementData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

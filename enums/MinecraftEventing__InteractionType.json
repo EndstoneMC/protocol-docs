@@ -64,6 +64,10 @@
     {
       "name": "Commanding",
       "value": 16
+    },
+    {
+      "name": "Equipping",
+      "value": 17
     }
   ]
 }

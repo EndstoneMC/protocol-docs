@@ -7,7 +7,7 @@
     },
     {
       "name": "Interaction Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "MinecraftEventing::InteractionType"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "Interaction Actor Color",
-      "type": "uint8"
+      "type": "uvarint32"
     }
   ]
 }

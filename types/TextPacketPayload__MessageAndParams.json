@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Message Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "TextPacketType",
       "constraints": {
         "enum_values": [
@@ -23,7 +23,9 @@
     {
       "name": "Parameter List",
       "type": "string",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 4
       }

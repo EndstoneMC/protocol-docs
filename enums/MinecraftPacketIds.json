@@ -920,6 +920,14 @@
     {
       "name": "SyncWorldClocks",
       "value": 344
+    },
+    {
+      "name": "SendPartyDestinationCookie",
+      "value": 349
+    },
+    {
+      "name": "PartyDestinationCookieResponse",
+      "value": 350
     }
   ]
 }

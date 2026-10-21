@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Enchant Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "Enchant::Type"
     },
     {

@@ -27,7 +27,7 @@
     },
     {
       "name": "distribution",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "SharedTypes::v1_21_10::RandomDistributionType"
     }
   ]

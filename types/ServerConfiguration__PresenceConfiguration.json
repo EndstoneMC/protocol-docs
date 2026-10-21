@@ -16,6 +16,13 @@
         "min_length": 1,
         "max_length": 40
       }
+    },
+    {
+      "name": "richPresenceId",
+      "type": "string",
+      "constraints": {
+        "max_length": 40
+      }
     }
   ]
 }

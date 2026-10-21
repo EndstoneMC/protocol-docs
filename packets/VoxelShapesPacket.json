@@ -6,7 +6,9 @@
     {
       "name": "Shapes",
       "type": "VoxelShapes::SerializableVoxelShape",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Name Map",

@@ -3,8 +3,7 @@
   "fields": [
     {
       "name": "value",
-      "type": "int32",
-      "repeat": 4
+      "type": "string"
     },
     {
       "name": "operation",

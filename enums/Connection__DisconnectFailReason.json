@@ -560,6 +560,14 @@
     {
       "name": "NonceNotValid",
       "value": 139
+    },
+    {
+      "name": "HostDisconnected",
+      "value": 140
+    },
+    {
+      "name": "EditorJoinIntentPolicyFailure",
+      "value": 141
     }
   ]
 }

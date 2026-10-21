@@ -3,7 +3,10 @@
   "fields": [
     {
       "name": "Structure Palette Name",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 256
+      }
     },
     {
       "name": "Should ignore entities?",

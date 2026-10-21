@@ -8,7 +8,9 @@
     {
       "name": "X Coordinates",
       "type": "float",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "min_items": 1,
         "max_items": 128
@@ -17,7 +19,9 @@
     {
       "name": "Y Coordinates",
       "type": "float",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "min_items": 1,
         "max_items": 128
@@ -26,7 +30,9 @@
     {
       "name": "Z Coordinates",
       "type": "float",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "min_items": 1,
         "max_items": 128

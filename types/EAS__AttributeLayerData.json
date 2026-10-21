@@ -9,6 +9,14 @@
       }
     },
     {
+      "name": "NoiseName",
+      "type": "string",
+      "constraints": {
+        "max_length": 128
+      },
+      "optional": true
+    },
+    {
       "name": "Dimension",
       "type": "DimensionType"
     },
@@ -19,7 +27,9 @@
     {
       "name": "Attributes",
       "type": "EAS::EnvironmentAttributeData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 1024
       }

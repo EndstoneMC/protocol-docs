@@ -4,22 +4,30 @@
     {
       "name": "blocks",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "entities",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "block_tags",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "entity_type_families",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

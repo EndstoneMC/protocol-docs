@@ -4,7 +4,9 @@
     {
       "name": "Colors",
       "type": "mce::Color",
-      "repeat": 4
+      "repeat": {
+        "count": 4
+      }
     }
   ]
 }

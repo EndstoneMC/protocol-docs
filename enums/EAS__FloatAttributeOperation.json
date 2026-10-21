@@ -23,11 +23,11 @@
     },
     {
       "name": "MINIMUM",
-      "value": 4
+      "value": 5
     },
     {
       "name": "MAXIMUM",
-      "value": 4
+      "value": 6
     }
   ]
 }

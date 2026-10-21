@@ -6,7 +6,9 @@
     {
       "name": "Missing Blobs",
       "type": "MissingBlobData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 4095
       }

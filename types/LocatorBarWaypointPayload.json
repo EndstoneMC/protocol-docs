@@ -11,7 +11,7 @@
     },
     {
       "name": "ActionFlag",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "ServerWaypointGroup::Action"
     }
   ]

@@ -12,15 +12,15 @@
     },
     {
       "name": "Slot",
-      "type": "uint8"
+      "type": "uvarint32"
     },
     {
       "name": "Selected Slot",
-      "type": "uint8"
+      "type": "uvarint32"
     },
     {
       "name": "Container ID",
-      "type": "uint8"
+      "type": "uvarint32"
     }
   ]
 }

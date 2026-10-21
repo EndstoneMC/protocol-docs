@@ -11,7 +11,7 @@
     },
     {
       "name": "Instigator's Child Actor Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "ActorType"
     },
     {

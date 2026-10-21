@@ -9,9 +9,13 @@
       "name": "ItemEnchants",
       "type": {
         "type": "EnchantmentInstance",
-        "repeat": "uvarint32"
+        "repeat": {
+          "prefix": "uvarint32"
+        }
       },
-      "repeat": 3,
+      "repeat": {
+        "count": 3
+      },
       "constraints": {
         "description": "Verify amount of EnchantmentInstances being serialized in ItemEnchants"
       }

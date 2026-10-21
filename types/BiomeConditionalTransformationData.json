@@ -4,7 +4,9 @@
     {
       "name": "transforms into",
       "type": "BiomeWeightedData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "condition json",

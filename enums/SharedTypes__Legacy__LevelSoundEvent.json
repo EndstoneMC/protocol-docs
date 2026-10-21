@@ -2163,7 +2163,7 @@
     },
     {
       "name": "Undefined",
-      "value": 601
+      "value": 604
     },
     {
       "name": "StoneSpearAttackHit",
@@ -2252,6 +2252,18 @@
     {
       "name": "Bounce",
       "value": 600
+    },
+    {
+      "name": "SlimeLanding",
+      "value": 601
+    },
+    {
+      "name": "AbsorbBlock",
+      "value": 602
+    },
+    {
+      "name": "EjectBlock",
+      "value": 603
     }
   ]
 }

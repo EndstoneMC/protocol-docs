@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Default Game Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "GameType",
       "constraints": {
         "enum_values": [

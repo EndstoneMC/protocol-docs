@@ -10,7 +10,9 @@
     {
       "name": "Values",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Update Type",

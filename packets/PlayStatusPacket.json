@@ -5,7 +5,7 @@
   "fields": [
     {
       "name": "Status",
-      "type": "int32_be",
+      "type": "uint32_be",
       "enum": "PlayStatus"
     }
   ]

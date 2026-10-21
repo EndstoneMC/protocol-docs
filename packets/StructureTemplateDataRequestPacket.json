@@ -5,7 +5,10 @@
   "fields": [
     {
       "name": "Structure Name",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 256
+      }
     },
     {
       "name": "Structure Position",

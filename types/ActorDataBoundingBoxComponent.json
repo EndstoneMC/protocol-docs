@@ -4,7 +4,9 @@
     {
       "name": "Actor Data Bounding Box",
       "type": "float",
-      "repeat": 3
+      "repeat": {
+        "count": 3
+      }
     }
   ]
 }

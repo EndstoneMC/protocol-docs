@@ -4,7 +4,9 @@
     {
       "name": "legacy pre hills edge",
       "type": "BiomeConditionalTransformationData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

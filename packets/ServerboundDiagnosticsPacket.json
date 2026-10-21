@@ -41,17 +41,30 @@
     {
       "name": "Memory Category Values",
       "type": "Memory::MemoryCategoryCounter",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Entity Diagnostics",
       "type": "ECS::Profiling::Diagnostics::EntityDiagnosticTimingInfo",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "System Diagnostics",
       "type": "ECS::Profiling::Diagnostics::SystemDiagnosticTimingInfo",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
+    },
+    {
+      "name": "Whisker Scopes",
+      "type": "Bedrock::Profile::Whisker::Diagnostics::ScopeDataSummary",
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

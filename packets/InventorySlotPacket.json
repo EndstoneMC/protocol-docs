@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Container Id",
-      "type": "uint8"
+      "type": "uvarint32"
     },
     {
       "name": "Slot",

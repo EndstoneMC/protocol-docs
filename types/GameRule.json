@@ -12,11 +12,13 @@
     {
       "name": "Rule Value",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           null,
           "bool",
-          "int32",
+          "int",
           "float"
         ]
       }

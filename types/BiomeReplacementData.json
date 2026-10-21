@@ -12,7 +12,9 @@
     {
       "name": "target biomes",
       "type": "uint16",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "amount",

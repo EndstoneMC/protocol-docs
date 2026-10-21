@@ -4,7 +4,9 @@
     {
       "name": "features",
       "type": "BiomeConsolidatedFeatureData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

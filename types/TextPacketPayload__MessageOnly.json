@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Message Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "TextPacketType",
       "constraints": {
         "enum_values": [

@@ -4,7 +4,9 @@
     {
       "name": "Item stack net ID variant",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "TypedServerNetId<struct ItemStackNetIdTag, int32_t, 0>",
           "TypedClientNetId<struct ItemStackRequestIdTag, int32_t, 0>",

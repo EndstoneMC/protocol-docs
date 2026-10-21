@@ -4,7 +4,9 @@
     {
       "name": "adjustments",
       "type": "BiomeElementData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

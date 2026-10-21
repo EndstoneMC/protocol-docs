@@ -4,13 +4,15 @@
   "fields": [
     {
       "name": "Reason",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "Connection::DisconnectFailReason"
     },
     {
       "name": "Messages",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "DisconnectPacketMessages",
           null

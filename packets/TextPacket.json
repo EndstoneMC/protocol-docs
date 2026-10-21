@@ -10,7 +10,11 @@
     {
       "name": "Body",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "name": "Message Type",
+          "type": "uvarint32",
+          "enum": "TextPacketType"
+        },
         "cases": [
           "TextPacketPayload::MessageOnly",
           "TextPacketPayload::AuthorAndMessage",
