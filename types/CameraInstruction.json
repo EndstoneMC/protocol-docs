@@ -30,6 +30,21 @@
       "name": "FieldOfView",
       "type": "CameraInstruction::FovInstruction",
       "optional": true
+    },
+    {
+      "name": "Spline",
+      "type": "CameraInstruction::SplineInstruction",
+      "optional": true
+    },
+    {
+      "name": "AttachToEntity",
+      "type": "CameraInstruction::AttachToEntityInstruction",
+      "optional": true
+    },
+    {
+      "name": "DetachFromEntity",
+      "type": "bool",
+      "optional": true
     }
   ]
 }

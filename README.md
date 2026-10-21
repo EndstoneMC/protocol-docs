@@ -1,4 +1,4 @@
-# Minecraft: Bedrock Edition Protocol Documentation (r21_u11)
+# Minecraft: Bedrock Edition Protocol Documentation (r21_u12)
 
-- **Current Release:** r21_u11
-- **Minecraft Version:** 1.21.114.1 (stable)
+- **Current Release:** r21_u12
+- **Minecraft Version:** 1.21.124.2 (stable)

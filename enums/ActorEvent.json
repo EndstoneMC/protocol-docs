@@ -232,6 +232,10 @@
     {
       "name": "DRINK_MILK",
       "value": 78
+    },
+    {
+      "name": "SHAKE_WETNESS_STOP",
+      "value": 79
     }
   ]
 }
