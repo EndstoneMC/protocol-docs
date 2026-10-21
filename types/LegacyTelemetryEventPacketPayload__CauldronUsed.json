@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Contents Color",
-      "type": "uint32"
+      "type": "uvarint32"
     },
     {
       "name": "Contents Type",

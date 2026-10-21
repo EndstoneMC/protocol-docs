@@ -11,12 +11,7 @@
     {
       "name": "Enum Options",
       "type": "string",
-      "repeat": {
-        "prefix": "uvarint32"
-      },
-      "constraints": {
-        "max_items": 10000
-      }
+      "repeat": "uvarint32"
     }
   ]
 }

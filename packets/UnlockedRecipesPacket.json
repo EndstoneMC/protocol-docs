@@ -4,15 +4,13 @@
   "fields": [
     {
       "name": "Packet Type",
-      "type": "string",
+      "type": "uint32",
       "enum": "UnlockedRecipesPacketPayload::PacketType"
     },
     {
       "name": "Unlocked Recipes List",
       "type": "string",
-      "repeat": {
-        "prefix": "uvarint32"
-      }
+      "repeat": "uvarint32"
     }
   ]
 }
