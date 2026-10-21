@@ -16,12 +16,12 @@
     },
     {
       "name": "Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "PhotoType"
     },
     {
       "name": "Source Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "PhotoType"
     },
     {

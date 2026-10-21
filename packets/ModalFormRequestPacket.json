@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Form ID",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Form UI JSON",

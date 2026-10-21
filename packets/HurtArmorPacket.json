@@ -4,15 +4,15 @@
   "fields": [
     {
       "name": "Cause",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Damage",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Armor Slots",
-      "type": "uvarint64"
+      "type": "uint64"
     }
   ]
 }

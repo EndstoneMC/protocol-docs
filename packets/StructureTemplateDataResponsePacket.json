@@ -12,7 +12,7 @@
     },
     {
       "name": "Response Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "StructureTemplateResponseType"
     }
   ]

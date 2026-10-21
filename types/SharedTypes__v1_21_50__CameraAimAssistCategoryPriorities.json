@@ -28,6 +28,19 @@
       }
     },
     {
+      "name": "block_tags",
+      "type": {
+        "key": "string",
+        "value": "int32"
+      },
+      "constraints": {
+        "additional_properties": {
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    {
       "name": "entity_default",
       "type": "int32",
       "constraints": {

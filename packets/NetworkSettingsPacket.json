@@ -8,7 +8,7 @@
     },
     {
       "name": "CompressionAlgorithm",
-      "type": "uint16",
+      "type": "string",
       "enum": "PacketCompressionAlgorithm"
     },
     {

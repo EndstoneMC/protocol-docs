@@ -3,11 +3,11 @@
   "fields": [
     {
       "name": "NetworkId",
-      "type": "uvarint64"
+      "type": "uint64"
     },
     {
       "name": "Shape Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "ScriptModuleDebugUtilities::ScriptDebugShapeType",
       "optional": true
     },
@@ -38,12 +38,15 @@
     },
     {
       "name": "Dimension ID",
-      "type": "AutomaticID<Dimension, int>"
+      "type": "AutomaticID<Dimension, int>",
+      "optional": true
     },
     {
       "name": "Extra Shape Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           null,
           "ArrowDataPayload",

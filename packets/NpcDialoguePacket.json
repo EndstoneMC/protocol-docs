@@ -8,7 +8,7 @@
     },
     {
       "name": "Npc Dialogue Action Type",
-      "type": "varint32",
+      "type": "string",
       "enum": "NpcDialoguePacketPayload::NpcDialogueActionType"
     },
     {
@@ -25,7 +25,10 @@
     },
     {
       "name": "Action JSON",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "description": "Check that there are no more actions than the maximum allowed, and that they are all valid."
+      }
     }
   ]
 }

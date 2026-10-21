@@ -8,12 +8,12 @@
     },
     {
       "name": "Event ID",
-      "type": "uint8",
+      "type": "string",
       "enum": "ActorEvent"
     },
     {
       "name": "Data",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

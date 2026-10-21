@@ -8,7 +8,10 @@
     },
     {
       "name": "View Angle",
-      "type": "Vec2"
+      "type": "Vec2",
+      "constraints": {
+        "description": "Check that x is in [10, 90], and y is in [10, 90]"
+      }
     },
     {
       "name": "Distance",
@@ -20,12 +23,12 @@
     },
     {
       "name": "Target Mode",
-      "type": "uint8",
+      "type": "string",
       "enum": "CameraAimAssistPacketPayload::TargetMode"
     },
     {
       "name": "Action",
-      "type": "uint8",
+      "type": "string",
       "enum": "CameraAimAssistPacketPayload::Action"
     },
     {

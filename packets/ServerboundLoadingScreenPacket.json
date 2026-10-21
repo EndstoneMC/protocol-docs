@@ -4,8 +4,14 @@
   "fields": [
     {
       "name": "Loading Screen Packet Type",
-      "type": "varint32",
-      "enum": "ServerboundLoadingScreenPacketType"
+      "type": "string",
+      "enum": "ServerboundLoadingScreenPacketType",
+      "constraints": {
+        "enum_values": [
+          2,
+          1
+        ]
+      }
     },
     {
       "name": "Loading Screen Id",

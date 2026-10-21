@@ -12,12 +12,12 @@
     },
     {
       "name": "Shake Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "CameraShakeType"
     },
     {
       "name": "Shake Action",
-      "type": "uint8",
+      "type": "string",
       "enum": "CameraShakeAction"
     }
   ]

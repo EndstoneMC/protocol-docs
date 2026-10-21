@@ -3,11 +3,11 @@
   "fields": [
     {
       "name": "X",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Z",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

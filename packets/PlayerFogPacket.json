@@ -5,7 +5,9 @@
     {
       "name": "Fog Stack",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

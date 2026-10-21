@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Time",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

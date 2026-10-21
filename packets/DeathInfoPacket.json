@@ -9,7 +9,9 @@
     {
       "name": "Death Cause Message List",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

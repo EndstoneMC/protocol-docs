@@ -4,17 +4,17 @@
   "fields": [
     {
       "name": "Operation",
-      "type": "uint8",
+      "type": "string",
       "enum": "CodeBuilderStorageQueryOptions::Operation"
     },
     {
       "name": "Category",
-      "type": "uint8",
+      "type": "string",
       "enum": "CodeBuilderStorageQueryOptions::Category"
     },
     {
       "name": "CodeStatus",
-      "type": "uint8",
+      "type": "string",
       "enum": "CodeBuilderExecutionState::CodeStatus"
     }
   ]

@@ -11,7 +11,7 @@
     },
     {
       "name": "Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "ActorLinkType"
     },
     {

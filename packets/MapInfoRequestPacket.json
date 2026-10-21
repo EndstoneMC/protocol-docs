@@ -8,8 +8,10 @@
     },
     {
       "name": "Client Pixels List",
-      "type": "unity_5eb3f6f7962d9979d50bf7c8efaa92c9::ClientPixelsProxy",
-      "repeat": "uint32",
+      "type": "MapInfoRequestPacketAnon::ClientPixelsProxy",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 16384
       }

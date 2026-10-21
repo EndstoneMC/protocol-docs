@@ -12,11 +12,11 @@
     },
     {
       "name": "Size",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Trader Tier",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Entity Unique Id",

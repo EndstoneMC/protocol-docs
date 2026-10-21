@@ -12,7 +12,7 @@
     },
     {
       "name": "Emote Length Ticks",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Xuid",

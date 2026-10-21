@@ -8,11 +8,11 @@
     },
     {
       "name": "Event Type",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Event Value",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

@@ -16,7 +16,7 @@
     },
     {
       "name": "Requested Operation",
-      "type": "uint8",
+      "type": "string",
       "enum": "StructureTemplateRequestOperation"
     }
   ]

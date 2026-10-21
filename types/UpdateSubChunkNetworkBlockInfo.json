@@ -7,19 +7,19 @@
     },
     {
       "name": "Runtime Id",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Update Flags",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Sync Message - Entity Unique ID",
-      "type": "uvarint64"
+      "type": "uint64"
     },
     {
       "name": "Sync Message - Message",
-      "type": "uvarint32"
+      "type": "uint32"
     }
   ]
 }

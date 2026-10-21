@@ -31,17 +31,17 @@
     },
     {
       "name": "Rotation",
-      "type": "uint8",
+      "type": "string",
       "enum": "Rotation"
     },
     {
       "name": "Mirror",
-      "type": "uint8",
+      "type": "string",
       "enum": "Mirror"
     },
     {
       "name": "Animation Mode",
-      "type": "uint8",
+      "type": "string",
       "enum": "AnimationMode"
     },
     {

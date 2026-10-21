@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Event Id",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Position",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Data",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

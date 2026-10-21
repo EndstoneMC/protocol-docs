@@ -8,7 +8,7 @@
     },
     {
       "name": "Redirect Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "ShowStoreOfferRedirectType"
     }
   ]

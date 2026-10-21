@@ -8,7 +8,7 @@
     },
     {
       "name": "Player Permission Level",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Custom Permission Flags",

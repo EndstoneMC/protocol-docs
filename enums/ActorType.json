@@ -612,6 +612,22 @@
     {
       "name": "CopperGolem",
       "value": 916
+    },
+    {
+      "name": "Nautilus",
+      "value": 9109
+    },
+    {
+      "name": "ZombieNautilus",
+      "value": 76694
+    },
+    {
+      "name": "Parched",
+      "value": 1117079
+    },
+    {
+      "name": "CamelHusk",
+      "value": 68504
     }
   ]
 }

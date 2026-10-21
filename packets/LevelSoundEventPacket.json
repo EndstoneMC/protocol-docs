@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Event ID",
-      "type": "uvarint32",
+      "type": "string",
       "enum": "SharedTypes::Legacy::LevelSoundEvent"
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "Data",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Actor Identifier",

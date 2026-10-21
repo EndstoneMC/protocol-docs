@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Armor Slot",
-      "type": "varint32",
+      "type": "string",
       "enum": "SharedTypes::Legacy::ArmorSlot"
     },
     {

@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "PacketType",
-      "type": "varint32",
+      "type": "string",
       "enum": "MultiplayerSettingsPacketType"
     }
   ]

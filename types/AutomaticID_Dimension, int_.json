@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "value",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

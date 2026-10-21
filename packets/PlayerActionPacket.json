@@ -8,7 +8,7 @@
     },
     {
       "name": "Action",
-      "type": "varint32",
+      "type": "string",
       "enum": "PlayerActionType"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "Face",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

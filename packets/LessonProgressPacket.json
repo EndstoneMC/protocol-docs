@@ -4,11 +4,11 @@
   "fields": [
     {
       "name": "Lesson Action",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Score",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Activity Id",

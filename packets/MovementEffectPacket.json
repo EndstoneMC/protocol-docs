@@ -8,12 +8,12 @@
     },
     {
       "name": "Effect ID",
-      "type": "varint32",
+      "type": "string",
       "enum": "MovementEffectType"
     },
     {
       "name": "Effect Duration",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Tick",

@@ -8,7 +8,7 @@
     },
     {
       "name": "Action",
-      "type": "int32",
+      "type": "string",
       "enum": "AgentActionType"
     },
     {

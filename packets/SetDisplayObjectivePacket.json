@@ -20,7 +20,7 @@
     },
     {
       "name": "SortOrder",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

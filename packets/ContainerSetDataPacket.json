@@ -8,11 +8,11 @@
     },
     {
       "name": "ID",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Value",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

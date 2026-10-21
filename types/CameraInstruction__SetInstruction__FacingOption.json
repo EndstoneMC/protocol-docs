@@ -1,9 +1,0 @@
-{
-  "name": "CameraInstruction::SetInstruction::FacingOption",
-  "fields": [
-    {
-      "name": "pos",
-      "type": "Vec3"
-    }
-  ]
-}

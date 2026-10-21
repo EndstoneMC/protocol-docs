@@ -21,7 +21,7 @@
     },
     {
       "name": "Identifier for Parameter",
-      "type": "uint8",
+      "type": "string",
       "enum": "GraphicsOverrideParameterType"
     },
     {

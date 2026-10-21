@@ -4,7 +4,11 @@
   "fields": [
     {
       "name": "ClientNetworkVersion",
-      "type": "int32_be"
+      "type": "int32",
+      "constraints": {
+        "minimum": 897,
+        "maximum": 897
+      }
     }
   ]
 }

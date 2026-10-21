@@ -91,7 +91,7 @@
     },
     {
       "name": "Listener",
-      "type": "uint8",
+      "type": "string",
       "enum": "SharedTypes::v1_21_90::CameraPreset::AudioListener",
       "optional": true
     },
@@ -102,12 +102,12 @@
     },
     {
       "name": "Aim Assist",
-      "type": "SharedTypes::v1_21_50::CameraPresetAimAssistDefinition",
+      "type": "SharedTypes::v1_21_50::CameraAimAssistCommandPresetDefinition",
       "optional": true
     },
     {
       "name": "Control Scheme",
-      "type": "uint8",
+      "type": "string",
       "enum": "ControlScheme::Scheme",
       "optional": true
     }

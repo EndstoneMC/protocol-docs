@@ -2110,8 +2110,56 @@
       "value": 565
     },
     {
-      "name": "Undefined",
+      "name": "Lunge1",
       "value": 566
+    },
+    {
+      "name": "Lunge2",
+      "value": 567
+    },
+    {
+      "name": "Lunge3",
+      "value": 568
+    },
+    {
+      "name": "AttackCritical",
+      "value": 569
+    },
+    {
+      "name": "SpearAttackHit",
+      "value": 570
+    },
+    {
+      "name": "SpearAttackMiss",
+      "value": 571
+    },
+    {
+      "name": "WoodenSpearAttackHit",
+      "value": 572
+    },
+    {
+      "name": "WoodenSpearAttackMiss",
+      "value": 573
+    },
+    {
+      "name": "ImitateParched",
+      "value": 574
+    },
+    {
+      "name": "ImitateCamelHusk",
+      "value": 575
+    },
+    {
+      "name": "SpearUse",
+      "value": 576
+    },
+    {
+      "name": "WoodenSpearUse",
+      "value": 577
+    },
+    {
+      "name": "Undefined",
+      "value": 578
     }
   ]
 }

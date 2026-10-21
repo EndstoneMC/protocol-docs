@@ -8,16 +8,16 @@
     },
     {
       "name": "Event ID",
-      "type": "uint8",
+      "type": "string",
       "enum": "MobEffectPacketPayload::Event"
     },
     {
       "name": "Effect ID",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Effect Amplifier",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Show Particles",
@@ -25,11 +25,15 @@
     },
     {
       "name": "Effect Duration Ticks",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Tick",
       "type": "PlayerInputTick"
+    },
+    {
+      "name": "Ambient",
+      "type": "bool"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Graphics Mode Change",
-      "type": "uint8",
+      "type": "string",
       "enum": "GraphicsMode",
       "optional": true
     }

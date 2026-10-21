@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Actor Unique ID",
-      "type": "varint64"
+      "type": "int64"
     }
   ]
 }

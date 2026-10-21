@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Type",
-      "type": "uint8",
+      "type": "string",
       "enum": "LabTablePacketPayload::Type"
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "Reaction",
-      "type": "uint8",
+      "type": "string",
       "enum": "LabTableReactionType"
     }
   ]

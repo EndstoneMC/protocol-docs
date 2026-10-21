@@ -236,6 +236,10 @@
     {
       "name": "SHAKE_WETNESS_STOP",
       "value": 79
+    },
+    {
+      "name": "KINETIC_DAMAGE_DEALT",
+      "value": 80
     }
   ]
 }

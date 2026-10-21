@@ -8,7 +8,7 @@
     },
     {
       "name": "Action",
-      "type": "uint8",
+      "type": "string",
       "enum": "ClientCameraAimAssistPacketAction"
     },
     {

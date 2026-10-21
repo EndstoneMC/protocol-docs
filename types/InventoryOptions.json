@@ -3,12 +3,12 @@
   "fields": [
     {
       "name": "Left Inventory Tab",
-      "type": "varint32",
+      "type": "string",
       "enum": "InventoryLeftTabIndex"
     },
     {
       "name": "Right Inventory Tab",
-      "type": "varint32",
+      "type": "string",
       "enum": "InventoryRightTabIndex"
     },
     {
@@ -17,12 +17,12 @@
     },
     {
       "name": "Layout Inv",
-      "type": "varint32",
+      "type": "string",
       "enum": "InventoryLayout"
     },
     {
       "name": "Layout Craft",
-      "type": "varint32",
+      "type": "string",
       "enum": "InventoryLayout"
     }
   ]

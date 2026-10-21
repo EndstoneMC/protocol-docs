@@ -8,7 +8,7 @@
     },
     {
       "name": "XP Value",
-      "type": "varint32"
+      "type": "int32"
     }
   ]
 }

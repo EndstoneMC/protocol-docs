@@ -4,17 +4,17 @@
   "fields": [
     {
       "name": "Violation Type",
-      "type": "varint32",
+      "type": "string",
       "enum": "PacketViolationType"
     },
     {
       "name": "Violation Severity",
-      "type": "varint32",
+      "type": "string",
       "enum": "PacketViolationSeverity"
     },
     {
       "name": "Violation PacketId",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "Violation Context",

@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Set",
-      "type": "CameraInstruction::SetInstruction",
+      "type": "CameraInstructionOptions::SetInstruction",
       "optional": true
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "name": "Fade",
-      "type": "CameraInstruction::FadeInstruction",
+      "type": "CameraInstructionOptions::FadeInstruction",
       "optional": true
     },
     {
       "name": "Target",
-      "type": "CameraInstruction::TargetInstruction",
+      "type": "CameraInstructionOptions::TargetInstruction",
       "optional": true
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "name": "FieldOfView",
-      "type": "CameraInstruction::FovInstruction",
+      "type": "CameraInstructionOptions::FovInstruction",
       "optional": true
     },
     {
       "name": "Spline",
-      "type": "CameraInstruction::SplineInstruction",
+      "type": "CameraInstructionOptions::SplineInstruction",
       "optional": true
     },
     {
       "name": "AttachToEntity",
-      "type": "CameraInstruction::AttachToEntityInstruction",
+      "type": "CameraInstructionOptions::AttachToEntityInstruction",
       "optional": true
     },
     {

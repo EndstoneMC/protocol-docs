@@ -4,7 +4,10 @@
   "fields": [
     {
       "name": "Identifier List",
-      "type": "CompoundTag"
+      "type": "CompoundTag",
+      "constraints": {
+        "description": "Verify that the tag contains at least the \"idlist\" key"
+      }
     }
   ]
 }

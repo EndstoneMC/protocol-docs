@@ -8,7 +8,7 @@
     },
     {
       "name": "State",
-      "type": "uint8",
+      "type": "string",
       "enum": "PlayerRespawnState"
     },
     {

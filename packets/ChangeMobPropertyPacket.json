@@ -20,7 +20,7 @@
     },
     {
       "name": "IntComponent Value",
-      "type": "varint32"
+      "type": "int32"
     },
     {
       "name": "FloatComponent Value",

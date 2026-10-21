@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Action",
-      "type": "uint8",
+      "type": "string",
       "enum": "PositionTrackingDBClientRequestPacketPayload::Action"
     },
     {

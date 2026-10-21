@@ -8,15 +8,15 @@
     },
     {
       "name": "Block Runtime ID",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Flags",
-      "type": "uvarint32"
+      "type": "uint32"
     },
     {
       "name": "Layer",
-      "type": "uvarint32"
+      "type": "uint32"
     }
   ]
 }

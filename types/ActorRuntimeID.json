@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Actor Runtime ID",
-      "type": "uvarint64"
+      "type": "uint64"
     }
   ]
 }
