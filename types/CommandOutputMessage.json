@@ -12,7 +12,9 @@
     {
       "name": "Parameters",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

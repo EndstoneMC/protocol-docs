@@ -628,6 +628,10 @@
     {
       "name": "CamelHusk",
       "value": 70552
+    },
+    {
+      "name": "SulfurCube",
+      "value": 2969
     }
   ]
 }

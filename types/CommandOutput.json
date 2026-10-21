@@ -13,7 +13,9 @@
     {
       "name": "Output Messages",
       "type": "CommandOutputMessage",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "Data Set",

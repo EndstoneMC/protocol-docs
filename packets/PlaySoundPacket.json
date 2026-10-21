@@ -17,6 +17,11 @@
     {
       "name": "Pitch",
       "type": "float"
+    },
+    {
+      "name": "Server Sound Handle",
+      "type": "ServerSoundHandle",
+      "optional": true
     }
   ]
 }

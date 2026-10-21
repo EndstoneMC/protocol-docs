@@ -5,7 +5,9 @@
     {
       "name": "Waypoints",
       "type": "LocatorBarWaypointPayload",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 40000
       }

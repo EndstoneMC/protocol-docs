@@ -9,7 +9,9 @@
     {
       "name": "Emote piece ids",
       "type": "mce::UUID",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

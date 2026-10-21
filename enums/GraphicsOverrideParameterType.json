@@ -196,6 +196,18 @@
     {
       "name": "AmbientIlluminance",
       "value": 48
+    },
+    {
+      "name": "EmissiveDesaturation",
+      "value": 49
+    },
+    {
+      "name": "SkyIntensity",
+      "value": 50
+    },
+    {
+      "name": "OrbitalOffsetDegrees",
+      "value": 51
     }
   ]
 }

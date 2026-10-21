@@ -8,6 +8,11 @@
       "type": "uint8",
       "enum": "GraphicsMode",
       "optional": true
+    },
+    {
+      "name": "Filter Profanity Change",
+      "type": "bool",
+      "optional": true
     }
   ]
 }

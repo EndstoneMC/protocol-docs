@@ -4,7 +4,7 @@
   "fields": [
     {
       "name": "Dimension ID",
-      "type": "AutomaticID<Dimension, int>"
+      "type": "DimensionType"
     },
     {
       "name": "Position",

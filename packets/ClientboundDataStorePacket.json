@@ -5,14 +5,18 @@
     {
       "name": "Updates",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "Bedrock::DDUI::DataStoreUpdate",
           "Bedrock::DDUI::DataStoreChange",
           "Bedrock::DDUI::DataStoreRemoval"
         ]
       },
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 500
       }

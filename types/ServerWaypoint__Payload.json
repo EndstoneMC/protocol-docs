@@ -16,8 +16,13 @@
       "optional": true
     },
     {
-      "name": "TextureId",
-      "type": "uint32",
+      "name": "TexturePath",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "IconSize",
+      "type": "Vec2",
       "optional": true
     },
     {

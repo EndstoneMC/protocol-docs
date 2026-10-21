@@ -7,13 +7,7 @@
     },
     {
       "name": "Weight",
-      "type": {
-        "switch": "uvarint32",
-        "cases": [
-          "float",
-          "string"
-        ]
-      }
+      "type": "float"
     },
     {
       "name": "Enabled",

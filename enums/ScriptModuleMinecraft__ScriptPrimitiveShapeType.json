@@ -1,5 +1,5 @@
 {
-  "name": "ScriptModuleDebugUtilities::ScriptDebugShapeType",
+  "name": "ScriptModuleMinecraft::ScriptPrimitiveShapeType",
   "values": [
     {
       "name": "Line",

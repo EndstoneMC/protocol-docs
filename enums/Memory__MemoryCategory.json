@@ -242,39 +242,39 @@
       "value": 59
     },
     {
-      "name": "Rendering_Library",
+      "name": "Rendering_RenderRegistry",
       "value": 60
     },
     {
-      "name": "RequestLog",
+      "name": "Rendering_Library",
       "value": 61
     },
     {
-      "name": "ResourcePacks",
+      "name": "RequestLog",
       "value": 62
     },
     {
-      "name": "Sound",
+      "name": "ResourcePacks",
       "value": 63
     },
     {
-      "name": "SubChunk_BiomeData",
+      "name": "Sound",
       "value": 64
     },
     {
-      "name": "SubChunk_BlockData",
+      "name": "SubChunk_BiomeData",
       "value": 65
     },
     {
-      "name": "SubChunk_LightData",
+      "name": "SubChunk_BlockData",
       "value": 66
     },
     {
-      "name": "Textures",
+      "name": "SubChunk_LightData",
       "value": 67
     },
     {
-      "name": "VR",
+      "name": "Textures",
       "value": 68
     },
     {

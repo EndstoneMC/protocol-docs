@@ -8,7 +8,9 @@
     {
       "name": "Values",
       "type": "uint32",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

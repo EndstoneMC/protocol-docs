@@ -10,7 +10,7 @@
     },
     {
       "name": "Attribute Layer Dimension",
-      "type": "AutomaticID<Dimension, int>"
+      "type": "DimensionType"
     },
     {
       "name": "Attributes Layer Settings",

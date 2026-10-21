@@ -4,7 +4,9 @@
     {
       "name": "Presets",
       "type": "SharedTypes::v1_21_90::CameraPreset",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

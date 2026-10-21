@@ -12,7 +12,9 @@
     {
       "name": "liquid_targeting_list",
       "type": "string",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "item_settings",

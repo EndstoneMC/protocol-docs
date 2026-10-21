@@ -20,7 +20,9 @@
     {
       "name": "AnimatedImageData",
       "type": "AnimatedImageData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "CapeImageData",
@@ -58,7 +60,9 @@
     {
       "name": "PersonaPieces",
       "type": "SerializedPersonaPieceHandle",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     },
     {
       "name": "PieceTintColors",

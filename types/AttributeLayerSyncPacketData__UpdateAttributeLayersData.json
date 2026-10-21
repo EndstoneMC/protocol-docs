@@ -4,7 +4,9 @@
     {
       "name": "Attribute Layers",
       "type": "EAS::AttributeLayerData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 512
       }

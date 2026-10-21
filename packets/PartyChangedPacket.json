@@ -3,11 +3,8 @@
   "name": "PartyChangedPacket",
   "fields": [
     {
-      "name": "party_id",
-      "type": "string",
-      "constraints": {
-        "max_length": 49
-      },
+      "name": "party_info",
+      "type": "PlayerPartyInfo",
       "optional": true
     }
   ]

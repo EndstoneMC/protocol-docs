@@ -5,7 +5,9 @@
     {
       "name": "Data",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "AttributeLayerSyncPacketData::UpdateAttributeLayersData",
           "AttributeLayerSyncPacketData::UpdateAttributeLayerSettingsData",

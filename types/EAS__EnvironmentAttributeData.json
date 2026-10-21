@@ -11,7 +11,9 @@
     {
       "name": "FromAttribute",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "EAS::BoolAttributeData",
           "EAS::FloatAttributeData",
@@ -23,7 +25,9 @@
     {
       "name": "Attribute",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "EAS::BoolAttributeData",
           "EAS::FloatAttributeData",
@@ -34,7 +38,9 @@
     {
       "name": "ToAttribute",
       "type": {
-        "switch": "uvarint32",
+        "switch": {
+          "type": "uvarint32"
+        },
         "cases": [
           "EAS::BoolAttributeData",
           "EAS::FloatAttributeData",

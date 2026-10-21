@@ -31,6 +31,11 @@
     {
       "name": "Actor Unique Id",
       "type": "int64"
+    },
+    {
+      "name": "Fire At Position",
+      "type": "Vec3",
+      "optional": true
     }
   ]
 }

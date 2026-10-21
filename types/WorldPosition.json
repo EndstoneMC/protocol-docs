@@ -7,7 +7,7 @@
     },
     {
       "name": "DimensionType",
-      "type": "AutomaticID<Dimension, int>"
+      "type": "DimensionType"
     }
   ]
 }

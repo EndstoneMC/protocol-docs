@@ -240,6 +240,10 @@
     {
       "name": "KINETIC_DAMAGE_DEALT",
       "value": 80
+    },
+    {
+      "name": "HURT_WITHOUT_RECEIVING_DAMAGE",
+      "value": 81
     }
   ]
 }

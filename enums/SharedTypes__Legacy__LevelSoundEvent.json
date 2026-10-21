@@ -2163,7 +2163,7 @@
     },
     {
       "name": "Undefined",
-      "value": 599
+      "value": 601
     },
     {
       "name": "StoneSpearAttackHit",
@@ -2244,6 +2244,14 @@
     {
       "name": "ResetGrowth",
       "value": 598
+    },
+    {
+      "name": "PushedByPlayer",
+      "value": 599
+    },
+    {
+      "name": "Bounce",
+      "value": 600
     }
   ]
 }

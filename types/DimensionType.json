@@ -1,5 +1,5 @@
 {
-  "name": "AutomaticID<Dimension, int>",
+  "name": "DimensionType",
   "fields": [
     {
       "name": "value",

@@ -10,7 +10,7 @@
     },
     {
       "name": "Dimension",
-      "type": "AutomaticID<Dimension, int>"
+      "type": "DimensionType"
     },
     {
       "name": "Settings",
@@ -19,7 +19,9 @@
     {
       "name": "Attributes",
       "type": "EAS::EnvironmentAttributeData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 1024
       }

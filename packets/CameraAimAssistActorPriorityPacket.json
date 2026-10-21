@@ -6,7 +6,9 @@
     {
       "name": "Camera Aim-Assist Actor Priority List",
       "type": "CameraAimAssistActorPriority::PriorityData",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

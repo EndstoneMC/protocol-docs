@@ -6,7 +6,9 @@
     {
       "name": "Camera Data Splines",
       "type": "SharedTypes::v1_26_0::CameraSplineDefinition",
-      "repeat": "uvarint32"
+      "repeat": {
+        "prefix": "uvarint32"
+      }
     }
   ]
 }

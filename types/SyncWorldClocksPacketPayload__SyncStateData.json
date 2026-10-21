@@ -4,7 +4,9 @@
     {
       "name": "ClockData",
       "type": "SyncWorldClockStateData",
-      "repeat": "uvarint32",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
       "constraints": {
         "max_items": 256
       }

@@ -7,8 +7,8 @@
       "name": "ClientNetworkVersion",
       "type": "int32_be",
       "constraints": {
-        "minimum": 944,
-        "maximum": 944
+        "minimum": 975,
+        "maximum": 975
       }
     }
   ]
