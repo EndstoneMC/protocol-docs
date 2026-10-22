@@ -4,15 +4,12 @@
     {
       "name": "Action",
       "type": "string",
-      "enum": "ScorePacketEntryAction"
+      "enum": "ScorePacketEntryAction",
+      "value": "Remove"
     },
     {
       "name": "Scoreboard Id",
       "type": "ScoreboardId"
-    },
-    {
-      "type": "bool",
-      "value": true
     },
     {
       "name": "Objective Name",
