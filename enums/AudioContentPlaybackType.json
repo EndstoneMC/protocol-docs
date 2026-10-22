@@ -2,12 +2,16 @@
   "name": "AudioContentPlaybackType",
   "values": [
     {
-      "name": "music",
+      "name": "Music",
       "value": 0
     },
     {
-      "name": "sound",
+      "name": "Sound",
       "value": 1
+    },
+    {
+      "name": "ConcurrentMusic",
+      "value": 2
     }
   ]
 }
