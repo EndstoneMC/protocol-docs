@@ -5,14 +5,15 @@
   "fields": [
     {
       "name": "Hud Element",
-      "type": "HudElement",
+      "type": "varint32",
+      "enum": "HudElement",
       "repeat": {
         "prefix": "uvarint32"
       }
     },
     {
       "name": "Hud Visible",
-      "type": "uvarint32",
+      "type": "varint32",
       "enum": "HudVisibility"
     }
   ]
