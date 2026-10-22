@@ -19,7 +19,7 @@
     },
     {
       "name": "Structure Block Type",
-      "type": "uvarint32",
+      "type": "varint32",
       "enum": "StructureBlockType"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "Redstone Save Mode",
-      "type": "uvarint32",
+      "type": "uint8",
       "enum": "StructureRedstoneSaveMode"
     }
   ]

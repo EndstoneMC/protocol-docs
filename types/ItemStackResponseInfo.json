@@ -83,8 +83,16 @@
       "type": "TypedClientNetId<struct ItemStackRequestIdTag, int32_t, 0>"
     },
     {
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "Containers",
-      "type": "entt::meta_any (*)(const entt::meta_any &, const cereal::SerializerContext &)"
+      "type": "ItemStackResponseContainerInfo",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
+      "optional": true
     }
   ]
 }
