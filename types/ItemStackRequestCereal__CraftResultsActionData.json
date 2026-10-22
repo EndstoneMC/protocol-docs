@@ -9,14 +9,9 @@
     {
       "name": "Craft Results",
       "type": "ItemStackRequestCereal::NetworkItemInstanceDescriptorData",
-      "repeat": {
-        "prefix": "uvarint32"
-      },
+      "repeat": "uvarint32",
       "constraints": {
-        "min_items": 1,
-        "items": {
-          "description": "Verify the craft result descriptor resolves to a non-empty item"
-        }
+        "min_items": 1
       }
     },
     {
