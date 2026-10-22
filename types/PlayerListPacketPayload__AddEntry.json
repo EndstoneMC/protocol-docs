@@ -28,6 +28,10 @@
       "type": "string"
     },
     {
+      "name": "PlayFab ID",
+      "type": "string"
+    },
+    {
       "name": "Platform Online ID",
       "type": "string"
     },

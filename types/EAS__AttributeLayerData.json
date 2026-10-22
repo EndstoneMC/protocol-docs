@@ -9,14 +9,6 @@
       }
     },
     {
-      "name": "NoiseName",
-      "type": "string",
-      "constraints": {
-        "max_length": 128
-      },
-      "optional": true
-    },
-    {
       "name": "Dimension",
       "type": "DimensionType"
     },

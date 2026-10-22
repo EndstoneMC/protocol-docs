@@ -21,6 +21,11 @@
       "type": "string",
       "enum": "ActorSwingSource",
       "optional": true
+    },
+    {
+      "name": "Hand",
+      "type": "uint8",
+      "enum": "HandSlot"
     }
   ]
 }

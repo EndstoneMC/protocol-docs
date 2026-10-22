@@ -6,12 +6,11 @@
       "type": "string"
     },
     {
-      "name": "PlayFabID",
-      "type": "string"
-    },
-    {
       "name": "ResourcePatch",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "description": "Verify that the string contains JSON within the maximum nesting depth"
+      }
     },
     {
       "name": "ImageData",
@@ -28,7 +27,10 @@
     },
     {
       "name": "GeometryData",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "description": "Verify that the string contains valid depth-limited JSON"
+      }
     },
     {
       "name": "GeometryDataMinEngineVersion",

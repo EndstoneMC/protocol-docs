@@ -936,6 +936,14 @@
     {
       "name": "recordstarted",
       "value": 352
+    },
+    {
+      "name": "clientboundmatchmakingstate",
+      "value": 353
+    },
+    {
+      "name": "serverboundmatchmakingcancel",
+      "value": 356
     }
   ]
 }

@@ -114,8 +114,12 @@
       "value": 27
     },
     {
-      "name": "unsupported",
+      "name": "coco",
       "value": 28
+    },
+    {
+      "name": "unsupported",
+      "value": 29
     }
   ]
 }

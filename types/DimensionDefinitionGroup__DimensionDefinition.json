@@ -39,6 +39,14 @@
       "constraints": {
         "max_length": 256
       }
+    },
+    {
+      "name": "Cloud Height",
+      "type": "varint32"
+    },
+    {
+      "name": "Render Clouds",
+      "type": "bool"
     }
   ]
 }

@@ -21,6 +21,11 @@
     {
       "name": "From Position",
       "type": "Vec3"
+    },
+    {
+      "name": "Hand",
+      "type": "uint8",
+      "enum": "HandSlot"
     }
   ]
 }

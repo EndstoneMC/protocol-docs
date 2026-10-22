@@ -1,0 +1,17 @@
+{
+  "name": "MatchmakingState",
+  "values": [
+    {
+      "name": "idle",
+      "value": 0
+    },
+    {
+      "name": "matchmaking",
+      "value": 1
+    },
+    {
+      "name": "matchfound",
+      "value": 2
+    }
+  ]
+}

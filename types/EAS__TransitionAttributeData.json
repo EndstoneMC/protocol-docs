@@ -1,0 +1,31 @@
+{
+  "name": "EAS::TransitionAttributeData",
+  "fields": [
+    {
+      "name": "FromAttribute",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          "EAS::BoolAttributeData",
+          "EAS::FloatAttributeData",
+          "EAS::ColorAttributeData"
+        ]
+      }
+    },
+    {
+      "name": "ToAttribute",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          "EAS::BoolAttributeData",
+          "EAS::FloatAttributeData",
+          "EAS::ColorAttributeData"
+        ]
+      }
+    },
+    {
+      "name": "Settings",
+      "type": "EAS::TransitionSettingsData"
+    }
+  ]
+}

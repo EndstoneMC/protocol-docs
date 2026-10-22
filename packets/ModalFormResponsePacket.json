@@ -10,6 +10,9 @@
     {
       "name": "JSON Response",
       "type": "string",
+      "constraints": {
+        "description": "Verify that the string contains valid depth-limited JSON"
+      },
       "optional": true
     },
     {

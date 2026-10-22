@@ -9,64 +9,15 @@
       }
     },
     {
-      "name": "FromAttribute",
+      "name": "Payload",
       "type": {
         "switch": "uvarint32",
         "cases": [
-          "EAS::BoolAttributeData",
-          "EAS::FloatAttributeData",
-          "EAS::ColorAttributeData"
-        ]
-      },
-      "optional": true
-    },
-    {
-      "name": "Attribute",
-      "type": {
-        "switch": "uvarint32",
-        "cases": [
-          "EAS::BoolAttributeData",
-          "EAS::FloatAttributeData",
-          "EAS::ColorAttributeData"
+          "EAS::ConstantAttributeData",
+          "EAS::TransitionAttributeData",
+          "EAS::NoiseTransitionAttributeData"
         ]
       }
-    },
-    {
-      "name": "ToAttribute",
-      "type": {
-        "switch": "uvarint32",
-        "cases": [
-          "EAS::BoolAttributeData",
-          "EAS::FloatAttributeData",
-          "EAS::ColorAttributeData"
-        ]
-      },
-      "optional": true
-    },
-    {
-      "name": "CurrentTransitionTicks",
-      "type": "uint32"
-    },
-    {
-      "name": "TotalTransitionTicks",
-      "type": "uint32"
-    },
-    {
-      "name": "Easing",
-      "type": "string",
-      "enum": "EasingType"
-    },
-    {
-      "name": "LocalTransitionTicks",
-      "type": "uint32"
-    },
-    {
-      "name": "NoiseTransition",
-      "type": "bool"
-    },
-    {
-      "name": "NoiseAlignment",
-      "type": "EAS::NoiseAlignment"
     }
   ]
 }
