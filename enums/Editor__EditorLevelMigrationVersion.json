@@ -2,11 +2,11 @@
   "name": "Editor::EditorLevelMigrationVersion",
   "values": [
     {
-      "name": "Legacy",
+      "name": "legacy",
       "value": 0
     },
     {
-      "name": "EditorAchievements",
+      "name": "editorachievements",
       "value": 1
     }
   ]

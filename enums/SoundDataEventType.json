@@ -2,31 +2,31 @@
   "name": "SoundDataEventType",
   "values": [
     {
-      "name": "Stop",
+      "name": "stop",
       "value": 0
     },
     {
-      "name": "SetVolume",
+      "name": "setvolume",
       "value": 1
     },
     {
-      "name": "SetPitch",
+      "name": "setpitch",
       "value": 2
     },
     {
-      "name": "Fade",
+      "name": "fade",
       "value": 3
     },
     {
-      "name": "SeekTo",
+      "name": "seekto",
       "value": 4
     },
     {
-      "name": "Pause",
+      "name": "pause",
       "value": 5
     },
     {
-      "name": "Resume",
+      "name": "resume",
       "value": 6
     }
   ]

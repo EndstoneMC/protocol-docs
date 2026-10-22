@@ -8,7 +8,8 @@
         "cases": [
           "EAS::BoolAttributeData",
           "EAS::FloatAttributeData",
-          "EAS::ColorAttributeData"
+          "EAS::ColorAttributeData",
+          "EAS::StringAttributeData"
         ]
       }
     }

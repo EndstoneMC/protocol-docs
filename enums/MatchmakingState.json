@@ -2,39 +2,39 @@
   "name": "MatchmakingState",
   "values": [
     {
-      "name": "Idle",
+      "name": "idle",
       "value": 0
     },
     {
-      "name": "Matchmaking",
+      "name": "matchmaking",
       "value": 1
     },
     {
-      "name": "MatchFound",
+      "name": "matchfound",
       "value": 2
     },
     {
-      "name": "Canceled",
+      "name": "canceled",
       "value": 3
     },
     {
-      "name": "PlayerLeftParty",
+      "name": "playerleftparty",
       "value": 4
     },
     {
-      "name": "PlayerLeftServer",
+      "name": "playerleftserver",
       "value": 5
     },
     {
-      "name": "ServerShutdown",
+      "name": "servershutdown",
       "value": 6
     },
     {
-      "name": "TimedOut",
+      "name": "timedout",
       "value": 7
     },
     {
-      "name": "RequeueAsParty",
+      "name": "requeueasparty",
       "value": 8
     }
   ]

@@ -2282,8 +2282,20 @@
       "value": 614
     },
     {
-      "name": "undefined",
+      "name": "convert_to_frostbite",
       "value": 615
+    },
+    {
+      "name": "convert_to_zombie",
+      "value": 616
+    },
+    {
+      "name": "crack",
+      "value": 617
+    },
+    {
+      "name": "undefined",
+      "value": 618
     }
   ]
 }

@@ -2,11 +2,11 @@
   "name": "AudioContentPlaybackType",
   "values": [
     {
-      "name": "Music",
+      "name": "music",
       "value": 0
     },
     {
-      "name": "Sound",
+      "name": "sound",
       "value": 1
     }
   ]

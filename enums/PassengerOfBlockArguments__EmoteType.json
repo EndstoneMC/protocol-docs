@@ -2,15 +2,15 @@
   "name": "PassengerOfBlockArguments::EmoteType",
   "values": [
     {
-      "name": "Standing",
+      "name": "standing",
       "value": 0
     },
     {
-      "name": "Riding",
+      "name": "riding",
       "value": 1
     },
     {
-      "name": "Laying",
+      "name": "laying",
       "value": 2
     }
   ]

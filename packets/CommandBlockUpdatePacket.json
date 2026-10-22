@@ -40,6 +40,10 @@
     {
       "name": "Execute On First Tick",
       "type": "bool"
+    },
+    {
+      "name": "Last Output Is Raw Message",
+      "type": "bool"
     }
   ]
 }

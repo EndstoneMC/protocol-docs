@@ -13,6 +13,11 @@
       "name": "Parameters",
       "type": "string",
       "repeat": "uvarint32"
+    },
+    {
+      "name": "Raw Message",
+      "type": "string",
+      "optional": true
     }
   ]
 }

@@ -4,7 +4,7 @@
     {
       "name": "Enchant Type",
       "type": "uint8",
-      "enum": "Enchant::Type"
+      "enum": "EnchantmentType"
     },
     {
       "name": "Enchant Level",

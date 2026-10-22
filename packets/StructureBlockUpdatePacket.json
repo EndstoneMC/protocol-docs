@@ -17,6 +17,10 @@
     {
       "name": "IsWaterlogged",
       "type": "bool"
+    },
+    {
+      "name": "KeepStructureVoid",
+      "type": "bool"
     }
   ]
 }
