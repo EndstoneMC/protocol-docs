@@ -67,10 +67,7 @@
     {
       "name": "PieceTintColors",
       "type": {
-        "key": {
-          "type": "string",
-          "enum": "SharedTypes::persona::PieceType"
-        },
+        "key": "SharedTypes::persona::PieceType",
         "value": "TintMapColor"
       }
     },

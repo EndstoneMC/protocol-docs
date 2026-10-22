@@ -2,6 +2,10 @@
   "name": "persona::AnimatedTextureType",
   "values": [
     {
+      "name": "None",
+      "value": 0
+    },
+    {
       "name": "Face",
       "value": 1
     },

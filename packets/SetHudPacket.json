@@ -5,8 +5,7 @@
   "fields": [
     {
       "name": "Hud Element",
-      "type": "varint32",
-      "enum": "HudElement",
+      "type": "HudElement",
       "repeat": {
         "prefix": "uvarint32"
       }

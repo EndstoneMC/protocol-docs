@@ -16,6 +16,16 @@
     {
       "name": "Percent of Total",
       "type": "uint8"
+    },
+    {
+      "name": "Position",
+      "type": "Vec3",
+      "optional": true
+    },
+    {
+      "name": "Dimension",
+      "type": "string",
+      "optional": true
     }
   ]
 }

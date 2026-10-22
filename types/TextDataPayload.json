@@ -15,6 +15,10 @@
       "optional": true
     },
     {
+      "name": "LineGapHeight",
+      "type": "float"
+    },
+    {
       "name": "DepthTest",
       "type": "bool"
     },
