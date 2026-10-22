@@ -7,23 +7,12 @@
       "enum": "InventorySourceType"
     },
     {
-      "type": "bool",
-      "value": true
-    },
-    {
       "name": "Container ID",
-      "type": "int8",
-      "optional": true
-    },
-    {
-      "type": "bool",
-      "value": true
+      "type": "entt::meta_any (*)(const entt::meta_any &, const cereal::SerializerContext &)"
     },
     {
       "name": "Bit Flags",
-      "type": "uvarint32",
-      "enum": "InventorySource::InventorySourceFlags",
-      "optional": true
+      "type": "entt::meta_any (*)(const entt::meta_any &, const cereal::SerializerContext &)"
     }
   ]
 }

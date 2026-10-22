@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Block Interaction Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "MinecraftEventing::POIBlockInteractionType"
     },
     {

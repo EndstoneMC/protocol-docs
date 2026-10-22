@@ -5,7 +5,7 @@
   "fields": [
     {
       "name": "Spawn Position Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "SpawnPositionType"
     },
     {

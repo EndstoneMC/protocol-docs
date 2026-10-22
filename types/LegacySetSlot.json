@@ -3,7 +3,7 @@
   "fields": [
     {
       "name": "Container Enum",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "ContainerEnumName"
     },
     {

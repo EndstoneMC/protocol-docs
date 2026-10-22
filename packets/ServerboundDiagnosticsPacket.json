@@ -60,6 +60,14 @@
       }
     },
     {
+      "name": "System Categories",
+      "type": "ECS::Profiling::Diagnostics::SystemCategory",
+      "repeat": {
+        "prefix": "uvarint32"
+      },
+      "optional": true
+    },
+    {
       "name": "Whisker Scopes",
       "type": "Bedrock::Profile::Whisker::Diagnostics::ScopeDataSummary",
       "repeat": {

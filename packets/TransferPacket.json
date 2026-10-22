@@ -13,6 +13,11 @@
     {
       "name": "Reload World",
       "type": "bool"
+    },
+    {
+      "name": "Gatherings Configuration",
+      "type": "ServerConfiguration::GatheringsConfigurationJoinInfo",
+      "optional": true
     }
   ]
 }

@@ -11,7 +11,7 @@
     },
     {
       "name": "Born Baby: Color",
-      "type": "uint8"
+      "type": "uvarint32"
     }
   ]
 }

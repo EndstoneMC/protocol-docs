@@ -292,6 +292,42 @@
     {
       "name": "UhOh",
       "value": 117
+    },
+    {
+      "name": "GettingWood",
+      "value": 118
+    },
+    {
+      "name": "BenchMaking",
+      "value": 119
+    },
+    {
+      "name": "TimeToMine",
+      "value": 120
+    },
+    {
+      "name": "HotTopic",
+      "value": 121
+    },
+    {
+      "name": "AcquireHardware",
+      "value": 122
+    },
+    {
+      "name": "GettingAnUpgrade",
+      "value": 123
+    },
+    {
+      "name": "MonsterHunter",
+      "value": 124
+    },
+    {
+      "name": "Diamonds",
+      "value": 125
+    },
+    {
+      "name": "PlethoraOfCats",
+      "value": 126
     }
   ]
 }

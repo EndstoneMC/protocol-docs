@@ -11,7 +11,7 @@
     },
     {
       "name": "Action Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "ItemUseOnActorInventoryTransaction::ActionType"
     },
     {

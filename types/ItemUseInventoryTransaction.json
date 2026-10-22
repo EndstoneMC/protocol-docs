@@ -7,12 +7,12 @@
     },
     {
       "name": "Action Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "ItemUseInventoryTransaction::ActionType"
     },
     {
       "name": "Trigger Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "ItemUseInventoryTransaction::TriggerType"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "Face",
-      "type": "uint8"
+      "type": "uvarint32"
     },
     {
       "name": "Slot",

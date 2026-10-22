@@ -18,7 +18,7 @@
         "cases": [
           null,
           "bool",
-          "int32",
+          "int",
           "float"
         ]
       }

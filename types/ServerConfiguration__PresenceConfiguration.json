@@ -2,29 +2,12 @@
   "name": "ServerConfiguration::PresenceConfiguration",
   "fields": [
     {
-      "name": "experienceName",
-      "type": "string",
-      "constraints": {
-        "min_length": 1,
-        "max_length": 40
-      },
-      "optional": true
-    },
-    {
-      "name": "worldName",
-      "type": "string",
-      "constraints": {
-        "min_length": 1,
-        "max_length": 40
-      },
-      "optional": true
-    },
-    {
       "name": "richPresenceId",
       "type": "string",
       "constraints": {
-        "max_length": 40
-      }
+        "max_length": 50
+      },
+      "optional": true
     }
   ]
 }

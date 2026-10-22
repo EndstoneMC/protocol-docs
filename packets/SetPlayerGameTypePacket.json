@@ -5,7 +5,7 @@
   "fields": [
     {
       "name": "Player Game Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "GameType"
     }
   ]

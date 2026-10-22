@@ -7,7 +7,7 @@
     },
     {
       "name": "Player Permissions",
-      "type": "int8",
+      "type": "uint8",
       "enum": "PlayerPermissionLevel"
     },
     {

@@ -568,6 +568,14 @@
     {
       "name": "EditorJoinIntentPolicyFailure",
       "value": 141
+    },
+    {
+      "name": "NetherNetIdentityNotAllowed",
+      "value": 142
+    },
+    {
+      "name": "InvalidName",
+      "value": 143
     }
   ]
 }

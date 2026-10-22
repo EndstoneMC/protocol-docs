@@ -8,7 +8,7 @@
     },
     {
       "name": "Npc Dialogue Action Type",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "NpcDialoguePacketPayload::NpcDialogueActionType"
     },
     {

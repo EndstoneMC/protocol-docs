@@ -19,6 +19,10 @@
       "type": "float"
     },
     {
+      "name": "Loop Count",
+      "type": "varint32"
+    },
+    {
       "name": "Server Sound Handle",
       "type": "ServerSoundHandle",
       "optional": true

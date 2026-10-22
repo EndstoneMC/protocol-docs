@@ -12,7 +12,7 @@
     },
     {
       "name": "Event Type",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "BossEventUpdateType"
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "name": "Color",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "BossBarColor"
     },
     {
       "name": "Overlay",
-      "type": "uint8",
+      "type": "uvarint32",
       "enum": "BossBarOverlay"
     }
   ]

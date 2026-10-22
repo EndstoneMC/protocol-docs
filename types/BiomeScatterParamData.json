@@ -10,7 +10,7 @@
     },
     {
       "name": "eval order",
-      "type": "varint32",
+      "type": "uvarint32",
       "enum": "SharedTypes::v1_21_10::CoordinateEvaluationOrder"
     },
     {
