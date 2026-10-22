@@ -14,17 +14,7 @@
     {
       "name": "Game Type",
       "type": "varint32",
-      "enum": "GameType",
-      "constraints": {
-        "enum_values": [
-          -1,
-          0,
-          1,
-          2,
-          5,
-          6
-        ]
-      }
+      "enum": "GameType"
     },
     {
       "name": "Position",
@@ -69,9 +59,7 @@
     {
       "name": "Block Properties",
       "type": "ServerBlockProperty",
-      "repeat": {
-        "prefix": "uvarint32"
-      }
+      "repeat": "uvarint32"
     },
     {
       "name": "Multiplayer Correlation Id",
