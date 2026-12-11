@@ -1,0 +1,17 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::VersionSelectType",
+  "values": [
+    {
+      "name": "alpha",
+      "value": 0
+    },
+    {
+      "name": "beta",
+      "value": 1
+    },
+    {
+      "name": "internal",
+      "value": 2
+    }
+  ]
+}

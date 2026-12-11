@@ -1,0 +1,63 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::Header",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+        "min_length": 1
+      }
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "uuid",
+      "type": "mce::UUID",
+      "constraints": {
+        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+      }
+    },
+    {
+      "name": "version",
+      "type": "SemVersion"
+    },
+    {
+      "name": "min_engine_version",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "base_game_version",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "pack_scope",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "platform_locked",
+      "type": "bool",
+      "optional": true
+    },
+    {
+      "name": "allow_random_seed",
+      "type": "bool",
+      "optional": true
+    },
+    {
+      "name": "lock_template_options",
+      "type": "bool",
+      "optional": true
+    },
+    {
+      "name": "pack_optimization_version",
+      "type": "string",
+      "optional": true
+    }
+  ]
+}

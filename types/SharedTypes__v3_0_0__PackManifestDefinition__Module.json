@@ -1,0 +1,35 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::Module",
+  "fields": [
+    {
+      "name": "type",
+      "type": "string"
+    },
+    {
+      "name": "uuid",
+      "type": "mce::UUID",
+      "constraints": {
+        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+      }
+    },
+    {
+      "name": "version",
+      "type": "SemVersion"
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "language",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "entry",
+      "type": "string",
+      "optional": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::PackManifestDocument",
+  "fields": [
+    {
+      "name": "format_version",
+      "type": "uint8"
+    },
+    {
+      "name": "header",
+      "type": "SharedTypes::v3_0_0::PackManifestDefinition::Header"
+    },
+    {
+      "name": "modules",
+      "type": "SharedTypes::v3_0_0::PackManifestDefinition::Module",
+      "repeat": "uvarint32",
+      "constraints": {
+        "min_items": 1
+      }
+    },
+    {
+      "name": "dependencies",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          "SharedTypes::v3_0_0::PackManifestDefinition::PackDependency",
+          "SharedTypes::v3_0_0::PackManifestDefinition::NativeModuleDependency"
+        ]
+      },
+      "repeat": "uvarint32",
+      "optional": true
+    },
+    {
+      "name": "settings",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          "SharedTypes::v3_0_0::PackManifestDefinition::LabelSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::SliderSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::ToggleSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::DropdownSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::MultiSelectSetting"
+        ]
+      },
+      "repeat": "uvarint32",
+      "constraints": {
+        "min_items": 1,
+        "max_items": 50
+      },
+      "optional": true
+    },
+    {
+      "name": "subpacks",
+      "type": "SharedTypes::v3_0_0::PackManifestDefinition::Subpack",
+      "repeat": "uvarint32",
+      "optional": true
+    },
+    {
+      "name": "capabilities",
+      "type": "string",
+      "repeat": "uvarint32",
+      "optional": true
+    },
+    {
+      "name": "metadata",
+      "type": "SharedTypes::v3_0_0::PackManifestDefinition::Metadata",
+      "optional": true
+    },
+    {
+      "name": "has_education_metadata",
+      "type": "bool",
+      "optional": true
+    }
+  ]
+}

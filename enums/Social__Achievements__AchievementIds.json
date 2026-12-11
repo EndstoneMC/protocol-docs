@@ -1,5 +1,5 @@
 {
-  "name": "MinecraftEventing::AchievementIds",
+  "name": "Social::Achievements::AchievementIds",
   "values": [
     {
       "name": "ChestFullOfCobblestone",

@@ -1,0 +1,62 @@
+{
+  "name": "EAS::AtmosphereAttributeData",
+  "fields": [
+    {
+      "name": "skyZenithColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "skyHorizonColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMin",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendStart",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMieStart",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMax",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "rayleighStrength",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunMieStrength",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "moonMieStrength",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunGlareShape",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "operation",
+      "type": "string",
+      "enum": "EAS::CompositeAttributeOperation"
+    }
+  ]
+}

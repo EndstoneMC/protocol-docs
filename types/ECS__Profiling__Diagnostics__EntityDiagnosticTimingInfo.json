@@ -3,11 +3,17 @@
   "fields": [
     {
       "name": "Display Name",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 512
+      }
     },
     {
       "name": "Entity",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 512
+      }
     },
     {
       "name": "Time in NS",
@@ -25,6 +31,9 @@
     {
       "name": "Dimension",
       "type": "string",
+      "constraints": {
+        "max_length": 512
+      },
       "optional": true
     }
   ]

@@ -9,7 +9,9 @@
           "EAS::BoolAttributeData",
           "EAS::FloatAttributeData",
           "EAS::ColorAttributeData",
-          "EAS::StringAttributeData"
+          "EAS::StringAttributeData",
+          "EAS::LightingAttributeData",
+          "EAS::AtmosphereAttributeData"
         ]
       }
     }

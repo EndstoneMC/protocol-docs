@@ -1,0 +1,21 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::Subpack",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "folder_name",
+      "type": "string"
+    },
+    {
+      "name": "memory_performance_tier",
+      "type": "int32",
+      "constraints": {
+        "minimum": 0,
+        "maximum": 5
+      }
+    }
+  ]
+}

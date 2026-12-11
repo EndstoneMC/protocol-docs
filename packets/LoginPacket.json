@@ -8,10 +8,7 @@
     },
     {
       "name": "Connection Request",
-      "type": "string",
-      "constraints": {
-        "description": "Connection request validity check"
-      }
+      "type": "string"
     }
   ]
 }

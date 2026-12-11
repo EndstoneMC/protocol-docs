@@ -1,0 +1,43 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::MultiSelectSetting",
+  "fields": [
+    {
+      "name": "type",
+      "type": "string",
+      "enum": "SharedTypes::v3_0_0::PackManifestDefinition::SettingType"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+        "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$",
+        "regex_flags": "icase"
+      }
+    },
+    {
+      "name": "text",
+      "type": "string"
+    },
+    {
+      "name": "options",
+      "type": "SharedTypes::v3_0_0::PackManifestDefinition::DropdownOption",
+      "repeat": "uvarint32",
+      "constraints": {
+        "min_items": 2,
+        "max_items": 20
+      }
+    },
+    {
+      "name": "defaults",
+      "type": "string",
+      "repeat": "uvarint32",
+      "constraints": {
+        "max_items": 20
+      }
+    },
+    {
+      "name": "selection_text",
+      "type": "string"
+    }
+  ]
+}

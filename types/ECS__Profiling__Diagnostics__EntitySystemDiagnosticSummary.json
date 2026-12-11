@@ -1,0 +1,30 @@
+{
+  "name": "ECS::Profiling::Diagnostics::EntitySystemDiagnosticSummary",
+  "fields": [
+    {
+      "name": "Entity Timings",
+      "type": "ECS::Profiling::Diagnostics::EntityDiagnosticTimingInfo",
+      "repeat": "uvarint32",
+      "constraints": {
+        "max_items": 16384
+      }
+    },
+    {
+      "name": "System Timings",
+      "type": "ECS::Profiling::Diagnostics::SystemDiagnosticTimingInfo",
+      "repeat": "uvarint32",
+      "constraints": {
+        "max_items": 8192
+      }
+    },
+    {
+      "name": "System Categories",
+      "type": "ECS::Profiling::Diagnostics::SystemCategory",
+      "repeat": "uvarint32",
+      "constraints": {
+        "max_items": 1024
+      },
+      "optional": true
+    }
+  ]
+}

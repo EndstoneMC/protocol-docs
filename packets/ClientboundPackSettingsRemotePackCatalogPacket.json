@@ -1,0 +1,11 @@
+{
+  "id": 368,
+  "name": "ClientboundPackSettingsRemotePackCatalogPacket",
+  "fields": [
+    {
+      "name": "Packs",
+      "type": "PackSettingsInfra::RemotePackSettingsPack",
+      "repeat": "uvarint32"
+    }
+  ]
+}

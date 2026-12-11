@@ -4,7 +4,7 @@
     {
       "name": "Achievement ID",
       "type": "uint8",
-      "enum": "MinecraftEventing::AchievementIds"
+      "enum": "Social::Achievements::AchievementIds"
     }
   ]
 }

@@ -3,11 +3,17 @@
   "fields": [
     {
       "name": "Label",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 512
+      }
     },
     {
       "name": "Indentation",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 8
+      }
     },
     {
       "name": "TotalHighCostNS",
