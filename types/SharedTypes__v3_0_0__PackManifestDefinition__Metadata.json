@@ -1,0 +1,37 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::Metadata",
+  "fields": [
+    {
+      "name": "authors",
+      "type": "string",
+      "repeat": "uvarint32",
+      "optional": true
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "license",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "product_type",
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "generated_with",
+      "type": {
+        "key": "string",
+        "value": {
+          "type": "string",
+          "repeat": "uvarint32"
+        }
+      },
+      "optional": true
+    }
+  ]
+}

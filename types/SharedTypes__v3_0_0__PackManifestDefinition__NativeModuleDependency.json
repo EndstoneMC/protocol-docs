@@ -1,0 +1,26 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::NativeModuleDependency",
+  "fields": [
+    {
+      "name": "module_name",
+      "type": "string"
+    },
+    {
+      "name": "version",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          {
+            "type": "string",
+            "enum": "SharedTypes::v3_0_0::PackManifestDefinition::VersionSelectType"
+          },
+          "string"
+        ]
+      }
+    },
+    {
+      "name": "optional",
+      "type": "bool"
+    }
+  ]
+}

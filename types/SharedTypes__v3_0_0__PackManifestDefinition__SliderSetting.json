@@ -1,0 +1,41 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::SliderSetting",
+  "fields": [
+    {
+      "name": "type",
+      "type": "string",
+      "enum": "SharedTypes::v3_0_0::PackManifestDefinition::SettingType"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+        "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$",
+        "regex_flags": "icase"
+      }
+    },
+    {
+      "name": "text",
+      "type": "string"
+    },
+    {
+      "name": "min",
+      "type": "float"
+    },
+    {
+      "name": "max",
+      "type": "float"
+    },
+    {
+      "name": "step",
+      "type": "float",
+      "constraints": {
+        "exclusive_minimum": 0
+      }
+    },
+    {
+      "name": "default",
+      "type": "float"
+    }
+  ]
+}

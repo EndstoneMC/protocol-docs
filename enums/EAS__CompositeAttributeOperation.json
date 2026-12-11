@@ -1,0 +1,13 @@
+{
+  "name": "EAS::CompositeAttributeOperation",
+  "values": [
+    {
+      "name": "OVERRIDE",
+      "value": 0
+    },
+    {
+      "name": "ALPHA_BLEND",
+      "value": 1
+    }
+  ]
+}

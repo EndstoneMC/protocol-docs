@@ -11,19 +11,11 @@
     },
     {
       "name": "Rotation",
-      "type": "float",
-      "constraints": {
-        "minimum": 0,
-        "maximum": 360
-      }
+      "type": "float"
     },
     {
       "name": "RotationLimit",
-      "type": "float",
-      "constraints": {
-        "minimum": 0,
-        "maximum": 360
-      }
+      "type": "float"
     },
     {
       "name": "EmoteType",

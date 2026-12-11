@@ -47,20 +47,8 @@
       }
     },
     {
-      "name": "Entity Diagnostics",
-      "type": "ECS::Profiling::Diagnostics::EntityDiagnosticTimingInfo",
-      "repeat": "uvarint32"
-    },
-    {
-      "name": "System Diagnostics",
-      "type": "ECS::Profiling::Diagnostics::SystemDiagnosticTimingInfo",
-      "repeat": "uvarint32"
-    },
-    {
-      "name": "System Categories",
-      "type": "ECS::Profiling::Diagnostics::SystemCategory",
-      "repeat": "uvarint32",
-      "optional": true
+      "name": "Entity System Diagnostics",
+      "type": "ECS::Profiling::Diagnostics::EntitySystemDiagnosticSummary"
     },
     {
       "name": "Whisker Scopes",

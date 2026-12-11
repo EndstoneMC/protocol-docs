@@ -1,0 +1,14 @@
+{
+  "name": "ShiftCollection",
+  "fields": [
+    {
+      "name": "Collection Name",
+      "type": "string"
+    },
+    {
+      "name": "Steps",
+      "type": "string",
+      "repeat": "uvarint32"
+    }
+  ]
+}

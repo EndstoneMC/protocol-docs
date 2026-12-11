@@ -1,0 +1,26 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::ToggleSetting",
+  "fields": [
+    {
+      "name": "type",
+      "type": "string",
+      "enum": "SharedTypes::v3_0_0::PackManifestDefinition::SettingType"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+        "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$",
+        "regex_flags": "icase"
+      }
+    },
+    {
+      "name": "text",
+      "type": "string"
+    },
+    {
+      "name": "default",
+      "type": "bool"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "EAS::LightingAttributeData",
+  "fields": [
+    {
+      "name": "sunIlluminance",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "moonIlluminance",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "moonColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "orbitalOffsetDegrees",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "flashIlluminance",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "flashColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "emissiveDesaturation",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "ambientIlluminance",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "ambientColor",
+      "type": "int32",
+      "repeat": 3,
+      "optional": true
+    },
+    {
+      "name": "skyIntensity",
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "operation",
+      "type": "string",
+      "enum": "EAS::CompositeAttributeOperation"
+    }
+  ]
+}

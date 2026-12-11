@@ -7,7 +7,10 @@
     },
     {
       "name": "index",
-      "type": "uint16"
+      "type": "uint16",
+      "constraints": {
+        "maximum": 16383
+      }
     }
   ]
 }

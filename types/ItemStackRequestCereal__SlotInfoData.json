@@ -3,7 +3,10 @@
   "fields": [
     {
       "name": "Full container name.",
-      "type": "FullContainerName"
+      "type": "FullContainerName",
+      "constraints": {
+        "description": "Verify that the container name is known"
+      }
     },
     {
       "name": "Slot",

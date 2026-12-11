@@ -18,6 +18,10 @@
     {
       "name": "Play Sound",
       "type": "PlaySoundPacketPayload"
+    },
+    {
+      "name": "Fade Out Seconds",
+      "type": "float"
     }
   ]
 }

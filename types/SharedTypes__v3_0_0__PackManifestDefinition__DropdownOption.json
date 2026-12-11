@@ -1,0 +1,19 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::DropdownOption",
+  "fields": [
+    {
+      "name": "name",
+      "type": "string",
+      "constraints": {
+        "min_length": 1
+      }
+    },
+    {
+      "name": "text",
+      "type": "string",
+      "constraints": {
+        "min_length": 1
+      }
+    }
+  ]
+}

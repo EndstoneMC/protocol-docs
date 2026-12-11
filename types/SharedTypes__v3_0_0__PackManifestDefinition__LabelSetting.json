@@ -1,0 +1,14 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::LabelSetting",
+  "fields": [
+    {
+      "name": "type",
+      "type": "string",
+      "enum": "SharedTypes::v3_0_0::PackManifestDefinition::SettingType"
+    },
+    {
+      "name": "text",
+      "type": "string"
+    }
+  ]
+}

@@ -3,7 +3,10 @@
   "fields": [
     {
       "name": "Category Name",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+        "max_length": 512
+      }
     },
     {
       "name": "System Index",

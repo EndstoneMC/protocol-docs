@@ -1,0 +1,16 @@
+{
+  "name": "PackSettingsInfra::RemotePackSettingsLocalization",
+  "fields": [
+    {
+      "name": "LocKey",
+      "type": "string"
+    },
+    {
+      "name": "LocalizedValues",
+      "type": {
+        "key": "string",
+        "value": "string"
+      }
+    }
+  ]
+}

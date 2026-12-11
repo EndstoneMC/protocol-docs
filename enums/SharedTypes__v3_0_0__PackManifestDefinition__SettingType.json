@@ -1,0 +1,25 @@
+{
+  "name": "SharedTypes::v3_0_0::PackManifestDefinition::SettingType",
+  "values": [
+    {
+      "name": "label",
+      "value": 0
+    },
+    {
+      "name": "slider",
+      "value": 1
+    },
+    {
+      "name": "toggle",
+      "value": 2
+    },
+    {
+      "name": "dropdown",
+      "value": 3
+    },
+    {
+      "name": "multiselect",
+      "value": 4
+    }
+  ]
+}

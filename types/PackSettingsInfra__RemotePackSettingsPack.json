@@ -1,0 +1,83 @@
+{
+  "name": "PackSettingsInfra::RemotePackSettingsPack",
+  "fields": [
+    {
+      "name": "PackId",
+      "type": "mce::UUID"
+    },
+    {
+      "name": "PackVersion",
+      "type": "SemVersion"
+    },
+    {
+      "name": "ContentId",
+      "type": "string",
+      "constraints": {
+        "max_length": 256
+      }
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "constraints": {
+        "max_length": 256
+      }
+    },
+    {
+      "name": "Description",
+      "type": "string",
+      "constraints": {
+        "max_length": 1024
+      }
+    },
+    {
+      "name": "IsMarketplaceItem",
+      "type": "bool"
+    },
+    {
+      "name": "IsPlatformLocked",
+      "type": "bool"
+    },
+    {
+      "name": "IsAddon",
+      "type": "bool"
+    },
+    {
+      "name": "SettingsDef",
+      "type": {
+        "switch": "uvarint32",
+        "cases": [
+          "SharedTypes::v3_0_0::PackManifestDefinition::LabelSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::SliderSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::ToggleSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::DropdownSetting",
+          "SharedTypes::v3_0_0::PackManifestDefinition::MultiSelectSetting"
+        ]
+      },
+      "repeat": "uvarint32"
+    },
+    {
+      "name": "SettingsValues",
+      "type": {
+        "key": "string",
+        "value": {
+          "switch": "uvarint32",
+          "cases": [
+            "float",
+            "bool",
+            "string",
+            {
+              "type": "string",
+              "repeat": "uvarint32"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "LocalizationKeys",
+      "type": "PackSettingsInfra::RemotePackSettingsLocalization",
+      "repeat": "uvarint32"
+    }
+  ]
+}
