@@ -3,7 +3,10 @@
   "fields": [
     {
       "name": "SkinImage",
-      "type": "SkinImage"
+      "type": "SkinImage",
+      "constraints": {
+        "description": "`ImageBytes` size must equal `Width` * `Height` * 4."
+      }
     },
     {
       "name": "AnimatedTextureType",

@@ -14,7 +14,10 @@
     },
     {
       "name": "ImageData",
-      "type": "SkinImage"
+      "type": "SkinImage",
+      "constraints": {
+        "description": "`ImageBytes` size must equal `Width` * `Height` * 4."
+      }
     },
     {
       "name": "AnimatedImageData",
@@ -23,7 +26,10 @@
     },
     {
       "name": "CapeImageData",
-      "type": "SkinImage"
+      "type": "SkinImage",
+      "constraints": {
+        "description": "`ImageBytes` size must equal `Width` * `Height` * 4."
+      }
     },
     {
       "name": "GeometryData",
